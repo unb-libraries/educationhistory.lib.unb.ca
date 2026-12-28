@@ -16,10 +16,10 @@
     "postinstall": "node scripts/postinstall.mjs"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "nuxt": "^4.7.1",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.6"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^8.3.0",
